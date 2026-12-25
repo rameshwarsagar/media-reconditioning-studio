@@ -85,6 +85,25 @@ stored in `%APPDATA%\MediaReconditioningStudio\`.
 - **Fixed:** the background pill no longer distorts or gets clipped at
   high Padding / Corner Radius slider values.
 
+**GIF Studio:**
+
+- **Fixed:** the wide dead gap between the tool pane and the frame viewer
+  at small window sizes — the splitter now opens exactly at the pane width.
+- **Fixed:** long file paths / FFmpeg info no longer spill out of the tool
+  pane on the Source tab; the informative labels wrap inside it instead of
+  forcing a horizontal scrollbar.
+- **Changed:** trimming is now frame-based — set the start/end frame with
+  integer fields, or select a frame in the viewer and press **Set Start «**
+  / **» Set End** instead of typing timestamps.
+- **Changed:** removed the redundant Speed (%) slider — Target FPS alone
+  controls playback speed (they multiplied into one frame delay anyway).
+- **New:** Open Frames Folder… — build an animation from a folder of
+  sequentially named frame images (natural numeric sort, e.g.
+  frame_2.png before frame_10.png).
+- **New:** Export Trimmed Frames… — save the frames inside the trim range
+  as sequentially named PNGs (frame_0001.png, …) for external editing,
+  then re-import the folder to rebuild the GIF (round trip).
+
 ### v0.1.0-beta2 (2026-12-25) — interactive crop box
 
 **Image Processing:**
