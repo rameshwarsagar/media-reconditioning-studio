@@ -44,6 +44,27 @@ stored in `%APPDATA%\MediaReconditioningStudio\`.
 | 7 | Export History & Presets | export log, built-in/user presets, project recipes |
 | 8 | Help | built-in How to Use guide with screenshots (F1) |
 
+## Changelog
+
+### v0.1.0-beta2 (2026-12-25) — interactive crop box
+
+**Image Processing:**
+
+- Drag the crop selection box to move it (clamped to the picture).
+- Drag any of the **8 handles** — 4 corners + 4 edge midpoints — to resize
+  the box visually.
+- X/Y/W/H fields stay in sync with the box in both directions, live while
+  dragging.
+- Aspect-ratio presets (1:1, 4:5, 16:9, …) lock the box while you drag.
+- Proper hover cursors (move / horizontal / vertical / diagonal resize).
+- Crop mode stays active after a rubber-band selection for immediate
+  fine-tuning.
+
+### v0.1.0-beta1 (2026-12-25) — first public beta
+
+- All eight workspaces, undo stacks, presets and project recipes.
+- Standalone Windows build (PyInstaller onedir), FFmpeg installed separately.
+
 ## Known limitations (beta)
 
 - Windows x64 only; no macOS/Linux builds yet.
