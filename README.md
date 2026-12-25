@@ -67,6 +67,24 @@ stored in `%APPDATA%\MediaReconditioningStudio\`.
   line now shows the output resolution, so scale/pad results are visible
   before exporting.
 
+**Image Processing:**
+
+- **New:** Fine Rotate in Transform — ±45° in 0.1° steps with live
+  preview while you drag the slider; Apply commits an undoable step.
+- **Fixed:** Color & Tone "Reset" left a stale preview; the panel now has
+  a single "Cancel" that restores the committed image.
+
+**Text Overlay:**
+
+- **Fixed:** dragging a selected text layer no longer leaves a dotted-line
+  trail along the drag path (the selection outline is now inside the
+  item's repaint region).
+- **Fixed:** curved text (arc up/down) no longer shifts left or clips its
+  left edge at high bend angles — the ink is now centered on the layer
+  position.
+- **Fixed:** the background pill no longer distorts or gets clipped at
+  high Padding / Corner Radius slider values.
+
 ### v0.1.0-beta2 (2026-12-25) — interactive crop box
 
 **Image Processing:**
