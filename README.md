@@ -61,6 +61,11 @@ stored in `%APPDATA%\MediaReconditioningStudio\`.
 - **New:** playback — press ▶ to play the trimmed range on the canvas
   (preview decode, no audio), pause with ❚❚, drag the seek bar to scrub
   while paused or during playback. The crop box follows playback frames.
+- **New:** Scale & Pad — with "Lock aspect ratio" checked, editing Width
+  or Height auto-adjusts the other to the selected pad ratio (or the
+  source ratio); changing the pad ratio refits the pair. The export info
+  line now shows the output resolution, so scale/pad results are visible
+  before exporting.
 
 ### v0.1.0-beta2 (2026-12-25) — interactive crop box
 
