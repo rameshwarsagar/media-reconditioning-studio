@@ -46,6 +46,22 @@ stored in `%APPDATA%\MediaReconditioningStudio\`.
 
 ## Changelog
 
+### v0.1.0-beta3 (2026-12-25) — Video Studio fixes + playback
+
+**Video Studio:**
+
+- **Fixed:** exporting with a pad/letterbox preset (e.g. 16:9) failed with
+  a broken output file — the canvas was computed smaller than the frame
+  instead of containing it.
+- **Fixed:** a failed or cancelled export no longer leaves a partial
+  output file behind (existing files are never touched).
+- **New:** interactive crop box — drag to move, 8 handles to resize,
+  rubber-band for a fresh selection; fully undoable (Ctrl+Z), matching
+  Image Processing.
+- **New:** playback — press ▶ to play the trimmed range on the canvas
+  (preview decode, no audio), pause with ❚❚, drag the seek bar to scrub
+  while paused or during playback. The crop box follows playback frames.
+
 ### v0.1.0-beta2 (2026-12-25) — interactive crop box
 
 **Image Processing:**
