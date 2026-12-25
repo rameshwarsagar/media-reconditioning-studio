@@ -1,0 +1,65 @@
+# Media Reconditioning Studio
+
+Desktop app for reconditioning **images, GIFs and video** — built with
+PySide6 + Pillow/OpenCV + FFmpeg. Eight workspaces (Image Processing, Text
+Overlay, GIF Studio, Video Studio, Batch Queue, Background & Canvas, Export
+History & Presets, Help) keep their editing state when you switch between
+them; every export is logged and every workspace can be saved as a reusable
+preset or project recipe.
+
+> This repository is the **public beta page**: it hosts downloads and issue
+> tracking. The application source is private; access can be granted
+> individually to contributors.
+
+## Download & run (30 seconds)
+
+1. Grab the latest **Windows zip** from the
+   [Releases page](https://github.com/rameshwarsagar/media-reconditioning-studio/releases).
+2. Extract it anywhere (e.g. `C:\Tools\`).
+3. Run `MediaReconditioningStudio\MediaReconditioningStudio.exe`.
+
+No installer, nothing to configure — user presets and the export history are
+stored in `%APPDATA%\MediaReconditioningStudio\`.
+
+> **Prerequisite for GIF / video / batch export:** FFmpeg must be on `PATH`.
+> Easiest way on Windows: `winget install Gyan.FFmpeg` (then restart the app),
+> or download a build from [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) and
+> add its `bin\` folder to `PATH`. Verify with **Help → Check FFmpeg Status**.
+> Image, text-overlay and canvas editing work **without** FFmpeg.
+
+> ⚠️ The executable is **unsigned**, so Windows SmartScreen may show a warning
+> on first launch — click **More info → Run anyway**. Check the file against
+> the SHA-256 listed in the release notes.
+
+## What you get
+
+| # | Workspace | Scope |
+| - | --------- | ----- |
+| 1 | Image Processing | canvas, crop/resize/color, undo stack |
+| 2 | Text Overlay | multiline, curved, styled text layers |
+| 3 | GIF Studio | high-quality palette-based GIF export |
+| 4 | Video Studio | reconditioning, titles, H.264/H.265/VP9 export |
+| 5 | Batch Queue | folder/file batching for images + video |
+| 6 | Background & Canvas | canvas backgrounds, compositing |
+| 7 | Export History & Presets | export log, built-in/user presets, project recipes |
+| 8 | Help | built-in How to Use guide with screenshots (F1) |
+
+## Known limitations (beta)
+
+- Windows x64 only; no macOS/Linux builds yet.
+- Unsigned build → SmartScreen warning on first launch.
+- FFmpeg required on `PATH` for GIF/video/batch export.
+
+## Reporting feedback
+
+Found a bug or have an idea? Open an issue — the
+[Bug report](https://github.com/rameshwarsagar/media-reconditioning-studio/issues/new?template=bug_report.yml)
+and [Feature request](https://github.com/rameshwarsagar/media-reconditioning-studio/issues/new?template=feature_request.yml)
+forms guide you. See [`BETA_FEEDBACK.md`](BETA_FEEDBACK.md) for a suggested
+test plan, or start a [Discussion](https://github.com/rameshwarsagar/media-reconditioning-studio/discussions).
+
+## License
+
+The application code is licensed under the MIT License — see
+[`LICENSE`](LICENSE). The standalone build does not bundle FFmpeg; testers
+install FFmpeg separately under its own license.

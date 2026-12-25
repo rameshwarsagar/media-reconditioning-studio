@@ -1,0 +1,54 @@
+name: Bug report
+description: Something crashed, looked wrong, or produced bad output
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please fill in every section — see
+        `BETA_FEEDBACK.md` for what helps most. If an error dialog appeared,
+        paste its text below.
+  - type: input
+    id: setup
+    attributes:
+      label: Your setup
+      placeholder: "Windows 11 24H2, release zip v0.1.0-beta1 (or: from source)"
+    validations:
+      required: true
+  - type: input
+    id: ffmpeg
+    attributes:
+      label: FFmpeg status
+      description: "Output of Help → Check FFmpeg Status, or 'not installed'"
+      placeholder: "ffmpeg version 7.x, C:\\ffmpeg\\bin\\ffmpeg.exe"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Opened ...
+        2. Clicked ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual
+      placeholder: |
+        Expected: ...
+        Actual: ...
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error dialog / log text
+      description: Paste any error dialog text or console output, if present
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
+      description: Drag files here
