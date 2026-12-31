@@ -46,7 +46,7 @@ stored in `%APPDATA%\MediaReconditioningStudio\`.
 
 ## Changelog
 
-### v0.1.0-beta4 (unreleased) — beta-test bug fixes
+### v0.1.0-beta4 (2026-12-31) — beta-test bug fixes
 
 **Image Processing:**
 
