@@ -46,6 +46,29 @@ stored in `%APPDATA%\MediaReconditioningStudio\`.
 
 ## Changelog
 
+### v0.1.0-beta4 (unreleased) — beta-test bug fixes
+
+**Image Processing:**
+
+- **Fixed:** tool-pane controls no longer overflow or clip on smaller
+  windows; every tool's controls fit and scroll cleanly.
+- **Fixed:** pending (unapplied) edits in a tool pane are no longer
+  silently dropped on export — they are committed as a single undoable
+  step before the export runs.
+
+**Text Overlay:**
+
+- **Fixed:** rotated text now looks identical on the canvas and in the
+  export — the view no longer double-rotates rotated layers.
+
+**GIF Studio:**
+
+- **New:** the Export panel shows a projected file size (e.g.
+  `~14.3 MB`) before you export, updating live as you change trim, FPS,
+  max width, colors or dithering — and a hint to lower **Max width**
+  when the projection exceeds 25 MB. No more surprise 100 MB+ GIFs from
+  noisy footage.
+
 ### v0.1.0-beta3 (2026-12-25) — Video Studio fixes + playback
 
 **Video Studio:**
